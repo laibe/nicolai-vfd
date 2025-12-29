@@ -1,0 +1,10 @@
+[package]
+name = "nicolai-vfd"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+embedded-hal = "1.0"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+linux-embedded-hal = "0.4"
